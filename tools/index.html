@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./style.css">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css"
+        integrity="sha512-iBBXm8fW90+nuLcSKlbmrPcLa0OT92xO1BIsZ+ywDWZCvqsWgccV3gFoRBv0z+8dLJgyAHIhR35VZc2oM/gI1w=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link id='favicon' rel="shortcut icon" href="/assets/images/favicon.ico" type="image/x-png">
+    <title>Open Source Security Tools | Nayan Acharya</title>
+</head>
+
+<body oncontextmenu="return false">
+    <div id="particles-js"></div>
+
+    <!-- navbar starts -->
+    <header>
+        <a href="/" class="logo"> Portfolio</a>
+        <div id="theme-toggle">
+            <i class="fas fa-moon"></i>
+            <i class="fas fa-sun"></i>
+        </div>
+        <div id="menu" class="fas fa-bars"></div>
+        <nav class="navbar">
+            <ul>
+                <li><a href="/#home">Home</a></li>
+                <li><a href="/#about">About</a></li>
+                <li><a href="/#skills">Skills</a></li>
+                <li><a href="/#education">Education</a></li>
+                <li><a href="/#research">Research</a></li>
+                <li><a href="/#work">Projects</a></li>
+                <li><a href="/#experience">Experience</a></li>
+                <li><a href="/#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    <!-- navbar ends -->
+
+    <!-- tools section starts -->
+    <section class="news" id="tools" style="padding-top: 10rem;">
+        <h2 class="heading"><i class="fas fa-toolbox"></i> Security <span>Tool Library</span></h2>
+        <p class="quote"
+            style="text-align: center; font-size: 1.6rem; color: var(--text-color); margin-bottom: 3rem; opacity: 0.8;">
+            Access a curated collection of essential tools and real-time trending repositories. Discover the
+            most popular and powerful utilities used by the cybersecurity community.
+        </p>
+        <div class="search-filter-container" style="max-width: 800px; margin: 0 auto 4rem auto; padding: 0 2rem;">
+            <div class="search-box" style="position: relative; margin-bottom: 2rem;">
+                <input type="text" id="tool-search" placeholder="Search for tools (e.g., nmap, metasploit)..."
+                    autocapitalize="off" autocorrect="off" spellcheck="false"
+                    style="width: 100%; padding: 1.5rem 2rem 1.5rem 5rem; border-radius: 5rem; background: var(--secondary-bg); color: var(--text-color); border: 0.1rem solid var(--border-color); font-size: 1.6rem;">
+                <i class="fas fa-search"
+                    style="position: absolute; left: 2rem; top: 50%; transform: translateY(-50%); font-size: 1.8rem; color: var(--secondary-text);"></i>
+            </div>
+
+            <div class="category-filter" id="category-btns"
+                style="display: flex; flex-wrap: wrap; justify-content: center; gap: 1rem;">
+                <button class="filter-btn active" data-category="all">All</button>
+                <button class="filter-btn" data-category="Hot Tools" style="border-color: #e67e22; color: #e67e22;"><i
+                        class="fas fa-fire"></i> Hot Tools</button>
+                <button class="filter-btn" data-category="Network Mapping">Network</button>
+                <button class="filter-btn" data-category="Exploitation">Exploitation</button>
+                <button class="filter-btn" data-category="Web Security">Web</button>
+                <button class="filter-btn" data-category="OSINT">OSINT</button>
+                <button class="filter-btn" data-category="Password Cracking">Cracking</button>
+                <button class="filter-btn" data-category="Vulnerability Scanning">Vuln Scan</button>
+                <button class="filter-btn" data-category="Utility">Utility</button>
+            </div>
+        </div>
+
+        <div class="news-container" id="tools-library">
+            <!-- tools cards will be injected here by tools.js -->
+            <div class="loader"></div>
+        </div>
+
+
+
+        <div id="load-more-container" style="text-align: center; margin-top: 3rem; display: none;">
+            <button id="load-more-btn" class="btn">
+                <span>Load More</span>
+                <i class="fas fa-sync-alt"></i>
+            </button>
+        </div>
+
+        <div class="backbtn" style="text-align: center; margin-top: 5rem;">
+            <a href="/" class="btn">
+                <i class="fas fa-arrow-left"></i>
+                <span>Back to Home</span>
+            </a>
+        </div>
+    </section>
+    <!-- tools section ends -->
+
+    <!-- footer section starts -->
+    <section class="footer">
+        <div class="box-container">
+            <div class="box">
+                <h3>Nayan's Portfolio</h3>
+                <p>Thank you for visiting my personal portfolio website. Connect with me over socials. <br /> <br />
+                    Keep Rising
+                    🚀. </p>
+            </div>
+            <div class="box">
+                <h3>quick links</h3>
+                <a href="#home"><i class="fas fa-chevron-circle-right"></i> home</a>
+                <a href="#about"><i class="fas fa-chevron-circle-right"></i> about</a>
+                <a href="#skills"><i class="fas fa-chevron-circle-right"></i> skills</a>
+                <a href="#education"><i class="fas fa-chevron-circle-right"></i> education</a>
+                <a href="#work"><i class="fas fa-chevron-circle-right"></i> projects</a>
+                <a href="#experience"><i class="fas fa-chevron-circle-right"></i> experience</a>
+                <a href="#research"><i class="fas fa-chevron-circle-right"></i> research</a>
+                <a href="/news/"><i class="fas fa-chevron-circle-right"></i> news</a>
+                <a href="/tools/"><i class="fas fa-chevron-circle-right"></i> tools</a>
+                <a href="/knowledge/"><i class="fas fa-chevron-circle-right"></i> knowledge</a>
+            </div>
+            <div class="box">
+                <h3>contact info</h3>
+                <p> <i class="fas fa-envelope"></i>nayanacharya51@gmail.com</p>
+                <p> <i class="fas fa-map-marked-alt"></i>Kathmandu, Nepal</p>
+                <div class="share">
+                    <a href="https://www.linkedin.com/in/nayan050/" class="fab fa-linkedin" aria-label="LinkedIn"
+                        target="_blank"></a>
+                    <a href="https://github.com/Nayan050" class="fab fa-github" aria-label="GitHub" target="_blank"></a>
+                    <a href="mailto:nayanacharya51@gmail.com" class="fas fa-envelope" aria-label="Mail"
+                        target="_blank"></a>
+                    <a href="https://t.me/NayanAcharya" class="fab fa-telegram-plane" aria-label="Telegram"
+                        target="_blank"></a>
+                </div>
+            </div>
+        </div>
+        <h1 class="credit">Designed by <a href="https://www.linkedin.com/in/nayan050/" target="_blank"> Nayan
+                Acharya.</a>
+        </h1><br>
+        <h4 class="credit">Copyright © Nayan Acharya®. All rights reserved.</h4>
+    </section>
+    <!-- footer section ends -->
+
+    <!-- scroll top btn -->
+    <a href="#tools" class="fas fa-angle-up" id="scroll-top"></a>
+
+    <!-- ==== ALL MAJOR JAVASCRIPT CDNS STARTS ==== -->
+    <!-- jquery cdn -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.min.js"
+        integrity="sha512-894YE6QWD5I59HgZOGReFYm4dnWc1Qt5NtvYSaNcOP+u1T9qYdvdihz0PPSiiqn/+/3e7Jo4EaG7TubfWGUrMQ=="
+        crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <!-- scroll reveal anim -->
+    <script src="https://unpkg.com/scrollreveal"></script>
+    <!-- ==== ALL MAJOR JAVASCRIPT CDNS ENDS ==== -->
+
+    <!-- particle.js links -->
+    <script src="../assets/js/particles.min.js"></script>
+    <script src="../assets/js/app.js"></script>
+    <script src="../assets/js/theme.js"></script>
+    <script src="../assets/js/tools.js"></script>
+
+</body>
+
+</html>

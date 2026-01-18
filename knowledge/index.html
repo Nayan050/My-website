@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./style.css">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css"
+        integrity="sha512-iBBXm8fW90+nuLcSKlbmrPcLa0OT92xO1BIsZ+ywDWZCvqsWgccV3gFoRBv0z+8dLJgyAHIhR35VZc2oM/gI1w=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link id='favicon' rel="shortcut icon" href="/assets/images/favicon.ico" type="image/x-png">
+    <title>Knowledge Library | Cybersecurity Research | Nayan Acharya</title>
+</head>
+
+<body oncontextmenu="return false">
+    <div id="particles-js"></div>
+
+    <!-- navbar starts -->
+    <header>
+        <a href="/" class="logo"> Portfolio</a>
+        <div id="theme-toggle">
+            <i class="fas fa-moon"></i>
+            <i class="fas fa-sun"></i>
+        </div>
+        <div id="menu" class="fas fa-bars"></div>
+        <nav class="navbar">
+            <ul>
+                <li><a href="/#home">Home</a></li>
+                <li><a href="/#about">About</a></li>
+                <li><a href="/#skills">Skills</a></li>
+                <li><a href="/#education">Education</a></li>
+                <li><a href="/#research">Research</a></li>
+                <li><a href="/#work">Projects</a></li>
+                <li><a href="/#experience">Experience</a></li>
+                <li><a href="/#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    <!-- navbar ends -->
+
+    <!-- knowledge section starts -->
+    <section class="knowledge" id="knowledge" style="padding-top: 10rem;">
+        <h2 class="heading"><i class="fas fa-book-reader"></i> Knowledge <span>Library</span></h2>
+
+        <!-- Search & Ask Section -->
+        <div class="search-ask-container">
+            <div class="search-box">
+                <input type="text" id="knowledge-search"
+                    placeholder="Ask a question or search topics (e.g., What is XSS?)...">
+                <button id="ask-btn"><i class="fas fa-paper-plane"></i> Ask AI</button>
+            </div>
+
+            <div id="ai-answer-container" class="ai-answer" style="display: none;">
+                <div class="answer-header">
+                    <span><i class="fas fa-robot"></i> Instant Answer</span>
+                    <button class="close-answer"><i class="fas fa-times"></i></button>
+                </div>
+                <div id="ai-answer-text" class="answer-content">
+                    <!-- Answer will be injected here -->
+                </div>
+                <div class="answer-source">
+                    Powered by Open Search Wiki
+                </div>
+            </div>
+        </div>
+
+        <!-- Knowledge Categories Grid -->
+        <div class="resource-container" id="knowledge-grid">
+            <!-- Cards will be injected by knowledge.js -->
+            <div class="loader"></div>
+        </div>
+
+        <div class="backbtn" style="text-align: center; margin-top: 5rem;">
+            <a href="/" class="btn">
+                <i class="fas fa-arrow-left"></i>
+                <span>Back to Home</span>
+            </a>
+        </div>
+    </section>
+    <!-- knowledge section ends -->
+
+    <!-- footer section starts -->
+    <section class="footer">
+        <div class="box-container">
+            <div class="box">
+                <h3>Nayan's Portfolio</h3>
+                <p>Thank you for visiting my security research portfolio. Explore my tools, news, and knowledge hubs.
+                    <br /> <br />
+                    Keep Learning, Keep Securing 🚀.
+                </p>
+            </div>
+            <div class="box">
+                <h3>quick links</h3>
+                <a href="/#home"><i class="fas fa-chevron-circle-right"></i> home</a>
+                <a href="/#about"><i class="fas fa-chevron-circle-right"></i> about</a>
+                <a href="/#work"><i class="fas fa-chevron-circle-right"></i> projects</a>
+                <a href="/news/"><i class="fas fa-chevron-circle-right"></i> news</a>
+                <a href="/tools/"><i class="fas fa-chevron-circle-right"></i> tools</a>
+                <a href="/knowledge/"><i class="fas fa-chevron-circle-right"></i> knowledge</a>
+            </div>
+            <div class="box">
+                <h3>contact info</h3>
+                <p> <i class="fas fa-envelope"></i>nayanacharya51@gmail.com</p>
+                <div class="share">
+                    <a href="https://www.linkedin.com/in/nayan050/" class="fab fa-linkedin" aria-label="LinkedIn"
+                        target="_blank"></a>
+                    <a href="https://github.com/Nayan050" class="fab fa-github" aria-label="GitHub" target="_blank"></a>
+                    <a href="mailto:nayanacharya51@gmail.com" class="fas fa-envelope" aria-label="Mail"
+                        target="_blank"></a>
+                </div>
+            </div>
+        </div>
+        <h1 class="credit">Designed by <a href="https://www.linkedin.com/in/nayan050/" target="_blank"> Nayan
+                Acharya.</a></h1>
+        <h4 class="credit">Copyright © Nayan Acharya®. All rights reserved.</h4>
+    </section>
+    <!-- footer section ends -->
+
+    <!-- scroll top btn -->
+    <a href="#knowledge" class="fas fa-angle-up" id="scroll-top"></a>
+
+    <!-- ==== JAVASCRIPT LINKS ==== -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
+    <script src="https://unpkg.com/scrollreveal"></script>
+    <script src="../assets/js/particles.min.js"></script>
+    <script src="../assets/js/app.js"></script>
+    <script src="../assets/js/theme.js"></script>
+    <script src="../assets/js/knowledge.js"></script>
+</body>
+
+</html>

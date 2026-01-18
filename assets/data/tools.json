@@ -1,0 +1,142 @@
+[
+    {
+        "name": "Nmap",
+        "category": "Network Mapping",
+        "description": "Indispensable tool for network discovery and security auditing. Port scanning, OS detection, and service version enumeration.",
+        "link": "https://github.com/nmap/nmap",
+        "icon": "fas fa-network-wired"
+    },
+    {
+        "name": "Metasploit",
+        "category": "Exploitation",
+        "description": "The world's most used penetration testing framework. Provides tools for scanning, exploiting vulnerabilities, and post-exploitation.",
+        "link": "https://github.com/rapid7/metasploit-framework",
+        "icon": "fas fa-biohazard"
+    },
+    {
+        "name": "Wireshark",
+        "category": "Packet Analysis",
+        "description": "The world's foremost network protocol analyzer. Allows you to see what's happening on your network at a microscopic level.",
+        "link": "https://github.com/wireshark/wireshark",
+        "icon": "fas fa-microscope"
+    },
+    {
+        "name": "Burp Suite",
+        "category": "Web Security",
+        "description": "An integrated platform for performing security testing of web applications. Essential for finding vulnerabilities like SQLi and XSS.",
+        "link": "https://portswigger.net/burp/communitydownload",
+        "icon": "fas fa-bug"
+    },
+    {
+        "name": "John the Ripper",
+        "category": "Password Cracking",
+        "description": "Fast password cracker, currently available for many flavors of Unix, Windows, DOS, and OpenVMS.",
+        "link": "https://github.com/openwall/john",
+        "icon": "fas fa-key"
+    },
+    {
+        "name": "Hashcat",
+        "category": "Password Cracking",
+        "description": "World's fastest and most advanced password recovery utility, supporting five unique modes of attack for over 300 optimized hashing algorithms.",
+        "link": "https://github.com/hashcat/hashcat",
+        "icon": "fas fa-unlock-alt"
+    },
+    {
+        "name": "SQLMap",
+        "category": "Exploitation",
+        "description": "Automatic SQL injection and database takeover tool. Automates the process of detecting and exploiting SQL injection flaws.",
+        "link": "https://github.com/sqlmapproject/sqlmap",
+        "icon": "fas fa-database"
+    },
+    {
+        "name": "OWASP ZAP",
+        "category": "Web Security",
+        "description": "Free, open-source web application security scanner. One of the world's most popular free security tools.",
+        "link": "https://github.com/zaproxy/zaproxy",
+        "icon": "fas fa-shield-alt"
+    },
+    {
+        "name": "Aircrack-ng",
+        "category": "Wireless Security",
+        "description": "Complete suite of tools to assess WiFi network security. Focuses on monitoring, attacking, testing, and cracking.",
+        "link": "https://github.com/aircrack-ng/aircrack-ng",
+        "icon": "fas fa-wifi"
+    },
+    {
+        "name": "Bettercap",
+        "category": "Network Mapping",
+        "description": "The Swiss Army knife for 802.11, BLE and Ethernet networks reconnaissance and MITM attacks.",
+        "link": "https://github.com/bettercap/bettercap",
+        "icon": "fas fa-user-secret"
+    },
+    {
+        "name": "Nuclei",
+        "category": "Vulnerability Scanning",
+        "description": "Fast and customizable vulnerability scanner based on simple YAML based templates. Extremely powerful for bug bounties.",
+        "link": "https://github.com/projectdiscovery/nuclei",
+        "icon": "fas fa-search"
+    },
+    {
+        "name": "Nikto",
+        "category": "Web Security",
+        "description": "Open source (GPL) web server scanner which performs comprehensive tests against web servers for multiple items.",
+        "link": "https://github.com/sullo/nikto",
+        "icon": "fas fa-server"
+    },
+    {
+        "name": "TheHarvester",
+        "category": "OSINT",
+        "description": "Simple to use tool for gathering subdomain names, e-mail addresses, and names from different public sources.",
+        "link": "https://github.com/laramies/theHarvester",
+        "icon": "fas fa-search-plus"
+    },
+    {
+        "name": "Sherlock",
+        "category": "OSINT",
+        "description": "Hunt down social media accounts by username across social networks.",
+        "link": "https://github.com/sherlock-project/sherlock",
+        "icon": "fas fa-user-circle"
+    },
+    {
+        "name": "CyberChef",
+        "category": "Utility",
+        "description": "The Cyber Swiss Army Knife - a web app for encryption, encoding, compression and data analysis.",
+        "link": "https://github.com/gchq/CyberChef",
+        "icon": "fas fa-utensils"
+    },
+    {
+        "name": "Ghidra",
+        "category": "Reverse Engineering",
+        "description": "A software reverse engineering (SRE) suite of tools developed by NSA's Research Directorate.",
+        "link": "https://github.com/NationalSecurityAgency/ghidra",
+        "icon": "fas fa-code-branch"
+    },
+    {
+        "name": "Impacket",
+        "category": "Network Analysis",
+        "description": "A collection of Python classes for working with network protocols. Essential for AD penetration testing.",
+        "link": "https://github.com/fortra/impacket",
+        "icon": "fas fa-terminal"
+    },
+    {
+        "name": "BloodHound",
+        "category": "Active Directory",
+        "description": "Uses graph theory to reveal the hidden and often unintended relationships within an Active Directory environment.",
+        "link": "https://github.com/BloodHoundAD/BloodHound",
+        "icon": "fas fa-project-diagram"
+    },
+    {
+        "name": "Hydra",
+        "category": "Password Cracking",
+        "description": "A very fast network logon cracker which supports many different services to attack.",
+        "link": "https://github.com/vanhauser-thc/thc-hydra",
+        "icon": "fas fa-door-open"
+    },
+    {
+        "name": "Responder",
+        "category": "Network Mapping",
+        "description": "A LLMNR, NBT-NS and MDNS poisoner, with built-in HTTP/SMB/MSSQL/FTP/LDAP rogue authentication server.",
+        "link": "https://github.com/lgandx/Responder",
+        "icon": "fas fa-broadcast-tower"
+    }
+]

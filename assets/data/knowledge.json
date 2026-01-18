@@ -1,0 +1,116 @@
+[
+    {
+        "category": "OWASP & Web Security",
+        "description": "The Open Worldwide Application Security Project® (OWASP) is a nonprofit foundation that works to improve the security of software.",
+        "resources": [
+            {
+                "name": "OWASP Top 10",
+                "link": "https://owasp.org/www-project-top-ten/"
+            },
+            {
+                "name": "Web Security Academy",
+                "link": "https://portswigger.net/web-security"
+            },
+            {
+                "name": "WSTG (Testing Guide)",
+                "link": "https://owasp.org/www-project-web-security-testing-guide/"
+            }
+        ],
+        "icon": "fas fa-shield-alt"
+    },
+    {
+        "category": "Cryptography",
+        "description": "Fundamentals of secure communication, encryption algorithms, and modern cryptographic protocols.",
+        "resources": [
+            {
+                "name": "Cryptohack",
+                "link": "https://cryptohack.org/"
+            },
+            {
+                "name": "Practical Cryptography",
+                "link": "http://practicalcryptography.com/"
+            },
+            {
+                "name": "A Graduate Course in Applied Cryptography",
+                "link": "https://toc.cryptobook.us/"
+            }
+        ],
+        "icon": "fas fa-lock"
+    },
+    {
+        "category": "OSINT & Recon",
+        "description": "Open Source Intelligence techniques and tools for gathering publicly available information.",
+        "resources": [
+            {
+                "name": "OSINT Framework",
+                "link": "https://osintframework.com/"
+            },
+            {
+                "name": "Bellingcat (OSINT Guides)",
+                "link": "https://www.bellingcat.com/category/resources/how-tos/"
+            },
+            {
+                "name": "IntelTechniques",
+                "link": "https://inteltechniques.com/tools/index.html"
+            }
+        ],
+        "icon": "fas fa-search-plus"
+    },
+    {
+        "category": "Active Directory & Windows",
+        "description": "Resources for understanding and attacking/defending AD environments and Windows domains.",
+        "resources": [
+            {
+                "name": "The Cyber Mentor (AD Guide)",
+                "link": "https://tcm-sec.com/active-directory-penetration-testing-cheatsheet/"
+            },
+            {
+                "name": "ADSecurity.org",
+                "link": "https://adsecurity.org/"
+            },
+            {
+                "name": "WADComs",
+                "link": "https://wadcoms.github.io/"
+            }
+        ],
+        "icon": "fab fa-windows"
+    },
+    {
+        "category": "Cloud Security",
+        "description": "Security best practices and penetration testing resources for AWS, Azure, and GCP.",
+        "resources": [
+            {
+                "name": "Hacking the Cloud",
+                "link": "https://hackingthe.cloud/"
+            },
+            {
+                "name": "Cloud Security Alliance",
+                "link": "https://cloudsecurityalliance.org/"
+            },
+            {
+                "name": "AWS Security Best Practices",
+                "link": "https://docs.aws.amazon.com/whitepapers/latest/aws-security-best-practices/welcome.html"
+            }
+        ],
+        "icon": "fas fa-cloud"
+    },
+    {
+        "category": "Cheatsheets & Handbooks",
+        "description": "Essential quick-reference guides for payloads, commands, and methodologies.",
+        "resources": [
+            {
+                "name": "PayloadsAllTheThings",
+                "link": "https://github.com/swisskyrepo/PayloadsAllTheThings"
+            },
+            {
+                "name": "HackTricks",
+                "link": "https://book.hacktricks.xyz/"
+            },
+            {
+                "name": "GTFOBins",
+                "link": "https://gtfobins.github.io/"
+            }
+        ],
+        "icon": "fas fa-file-code"
+    }
+]

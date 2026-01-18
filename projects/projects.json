@@ -1,0 +1,142 @@
+[
+  {
+    "name": "SIEM Implementation & Threat Detection",
+    "desc": "Deployed SIEM solutions to ingest logs, created custom dashboards for real-time monitoring, and developed correlation rules to detect advanced persistent threats.",
+    "image": "siem",
+    "category": "cybersecurity",
+    "links": {
+      "view": "#",
+      "code": "#"
+    }
+  },
+  {
+    "name": "Malware Analysis & Reverse Engineering",
+    "desc": "Analyzed suspicious executables in a sandbox environment using diverse tools. Reverse-engineered malware samples to understand behavior and indicators of compromise (IOCs).",
+    "image": "malware",
+    "category": "cybersecurity",
+    "links": {
+      "view": "#",
+      "code": "#"
+    }
+  },
+  {
+    "name": "Cloud Infrastructure Security Audit",
+    "desc": "Conducted security audits of Azure environments, identifying misconfigurations in IAM policies and storage buckets. Implemented hardening measures to ensure CIS benchmark compliance.",
+    "image": "cloudsec",
+    "category": "cybersecurity",
+    "links": {
+      "view": "#",
+      "code": "#"
+    }
+  },
+  {
+    "name": "VAPT - Web Application Security",
+    "desc": "Conducted a comprehensive VAPT on a web application by identifying and exploiting critical vulnerabilities and providing detailed remediation recommendations.",
+    "image": "vapt",
+    "category": "cybersecurity",
+    "links": {
+      "view": "#",
+      "code": "#"
+    }
+  },
+  {
+    "name": "Red Team - Corporate Network Attack",
+    "desc": "Led a Red Team operation simulating an attack on a corporate network to identify and exploit key security weaknesses and documented attack vectors with strategic recommendations.",
+    "image": "redteam",
+    "category": "cybersecurity",
+    "links": {
+      "view": "#",
+      "code": "#"
+    }
+  },
+  {
+    "name": "Phishing Awareness Campaign",
+    "desc": "Designed and executed a phishing simulation targeting employees, analysed results, and led a campaign to raise awareness on recognizing phishing attempts.",
+    "image": "phishing",
+    "category": "cybersecurity",
+    "links": {
+      "view": "#",
+      "code": "#"
+    }
+  },
+  {
+    "name": "Human Following Robocar",
+    "desc": "Human Following Robocar which follows human made using arduino, ultrasonic, IR sensor, motor driver and DC motors.",
+    "image": "hfr",
+    "category": "iot",
+    "links": {
+      "view": "https://github.com/Nayan050/Human-Following-Robocar",
+      "code": "https://github.com/Nayan050/Human-Following-Robocar"
+    }
+  },
+  {
+    "name": "EcoSense: IoT Waste Management",
+    "desc": "A GSM-Enabled IoT Solution for Intelligent Waste Management published in IEEE Xplore. Features real-time ultrasonic monitoring and automated GSM alerts.",
+    "image": "iwm",
+    "category": "iot",
+    "links": {
+      "view": "https://ieeexplore.ieee.org/document/10593240",
+      "code": "https://github.com/Nayan050/EcoSense-A-GSM-Enabled-IoT-Solution-for-Intelligent-Waste-Management"
+    }
+  },
+  {
+    "name": "Smart Toll Gate",
+    "desc": "Smart toll gate using arduino , ultra sonic sensor and servo motor.",
+    "image": "stg",
+    "category": "iot",
+    "links": {
+      "view": "/",
+      "code": "/"
+    }
+  },
+  {
+    "name": "Portfolio Website",
+    "desc": "Personal Portfolio Website. Don't Need Much Info About It, Just Scroll Down. You're Here Only!",
+    "image": "portfolio1",
+    "category": "webdev",
+    "links": {
+      "view": "#",
+      "code": "https://github.com/Nayan050/portfolio"
+    }
+  },
+  {
+    "name": "Personal website",
+    "desc": "Personal portfolio website built using HTML5, CSS, JS, Bootstrap4, JQuery.",
+    "image": "portfolio2",
+    "category": "webdev",
+    "links": {
+      "view": "https://nayan050.github.io/Personal-Website/",
+      "code": "https://github.com/Nayan050/Personal-Website"
+    }
+  },
+  {
+    "name": "TinDog",
+    "desc": "TinDog a website where you can buy your favroite dog online, made using HTML, CSS and JS.",
+    "image": "td",
+    "category": "webdev",
+    "links": {
+      "view": "https://nayan050.github.io/Tindog/",
+      "code": "https://github.com/Nayan050/Tindog"
+    }
+  },
+  {
+    "name": "Website Design of a Hotel",
+    "desc": "Website designing of a Hotel using Canva.",
+    "image": "hwd",
+    "category": "webdes",
+    "links": {
+      "view": "https://bit.ly/3RaULyC",
+      "code": "https://github.com/Nayan050/Hotel-Website-Design"
+    }
+  },
+  {
+    "name": "Advanced Attendance System",
+    "desc": "ADVANCE ATTENDANCE SYSTEM USING OpenCV [Face Recognition].",
+    "image": "aas",
+    "category": "py",
+    "links": {
+      "view": "https://github.com/Nayan050/Advance-attendane-system",
+      "code": "https://github.com/Nayan050/Advance-attendane-system"
+    }
+  }
+]
